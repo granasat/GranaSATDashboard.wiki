@@ -4,7 +4,7 @@ Los principales scripts del dashboard son:
 
 La clase Propator es la encargada de propagar el TLE y calcular cuando el satélite (que estamos mirando) va a pasar encima de nuestra estación base. Su funcionamiento es tal que, empieza a propagar y cuando la elevación es mayor a 0 comienza a guardar todos los datos de por donde pasa, cuando ya la elevación pasa a ser negativa coge esta información y la guarda. La salida de la clase es un array con todos los pases del satélite indicado.
 
-### [Recordings]()https://github.com/granasat/GranaSATDashboard/tree/master/recordings
+### [Recordings](https://github.com/granasat/GranaSATDashboard/tree/master/recordings)
 
 En el directorio [recordings](https://github.com/granasat/GranaSATDashboard/tree/master/recordings) es donde se guardarán todos los audios de los pases. El archivo data.json tendrá toda la información de los archivos, cuando se grabó, quien lo grabo, a que hora, etc. El script [recordings.js]() se llama justo cuando se graba el pase y es el encargado de meter toda la información en el data.json
 
