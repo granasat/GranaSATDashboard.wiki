@@ -16,11 +16,11 @@ Además cuenta con una vista TreeView donde se pueden modificar la mayor parte d
 
 Lo primero que nos encontramos al entrar en el Dashboard son los pases que hay actualmente programados, y la opción de iniciar sesión.
 
-![Primera vista Dashboard](https://github.com/acien101/GranaSATDashboard/blob/master/static/images/wiki/GranaSAT1.png?raw=true)
+![Primera vista Dashboard](https://github.com/granasat/GranaSATDashboard/blob/master/static/images/wiki/GranaSAT1.png?raw=true)
 
 Cuando iniciemos sesión el número de pestañas aumentará (dependiendo de el número de permisos que tenga el usuario) y podremos acceder a más opciones.
 
-![Vista dashboard](https://github.com/acien101/GranaSATDashboard/blob/master/static/images/wiki/GranaSAT2.png?raw=true)
+![Vista dashboard](https://github.com/granasat/GranaSATDashboard/blob/master/static/images/wiki/GranaSAT2.png?raw=true)
 
 Las diferentes pestañas son:
 * Rotors: Para mover los rotores manualmente.
