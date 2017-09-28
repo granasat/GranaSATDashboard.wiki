@@ -3,12 +3,12 @@ GranaSATDashboard es una aplicación basada en web para el control de tierra de 
 ## Recursos
 
 GranaSATDashboard está creado sobre Nodejs y Angularjs (además de scripts en otros lenguajes), con lo que la documentación de la aplicación será tal que:
-* [Introducción](https://github.com/acien101/GranaSATDashboard/wiki/Introducci%C3%B3n)
-* [Lado de Servidor](https://github.com/acien101/GranaSATDashboard/wiki/Lado-de-servidor)
-* [Lado de cliente](https://github.com/acien101/GranaSATDashboard/wiki/Lado-de-cliente)
-* [Scripts](https://github.com/acien101/GranaSATDashboard/wiki/Scripts)
-* [Pases](https://github.com/acien101/GranaSATDashboard/wiki/Pases)
-* [Sat_library](https://github.com/acien101/GranaSATDashboard/wiki/sat_library)
+* [Introducción](https://github.com/granasat/GranaSATDashboard/wiki/Introducci%C3%B3n)
+* [Lado de Servidor](https://github.com/granasat/GranaSATDashboard/wiki/Lado-de-servidor)
+* [Lado de cliente](https://github.com/granasat/GranaSATDashboard/wiki/Lado-de-cliente)
+* [Scripts](https://github.com/granasat/GranaSATDashboard/wiki/Scripts)
+* [Pases](https://github.com/granasat/GranaSATDashboard/wiki/Pases)
+* [Sat_library](https://github.com/granasat/GranaSATDashboard/wiki/sat_library)
 
 ## Pre-requisitos
 
