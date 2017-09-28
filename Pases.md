@@ -13,4 +13,4 @@ El problema que se nos presenta es que necesitamos calcular todos los pases de l
 
 De esta forma solo se tiene una copia de los próximos pases, así cuando se programa uno el usuario envía una petición con el identificador del pase que quiere programar, y lo mismo para cuando lo quiere deshacer.
 
-Todo esto se hace en el [app.js](https://github.com/acien101/GranaSATDashboard/blob/master/app.js) en los métodos refreshPasses(), refreshSatellites() y fetchPasses().
+Todo esto se hace en el [app.js](https://github.com/granasat/GranaSATDashboard/blob/master/app.js) en los métodos refreshPasses(), refreshSatellites() y fetchPasses().
