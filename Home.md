@@ -47,14 +47,14 @@ $ var db = new require("./utils/test_database.js")();
 Direwolf es el encargado de codificar/decodifiar los frames en AX25.
 Para ello debe ser instalado en el servidor (ver TFG de Antonio Serrano o https://github.com/wb2osz/direwolf). 
 
-Una vez instalado, en el fichero /utils/direwolf.conf debemos indicar en la variable ADEVICE la tarjeta de audio de la cuál Direwolf obtendrá audio y a través de la cual enviará los paquetes.
+Una vez instalado, en el fichero /utils/direwolf.conf debemos indicar en la variable ADEVICE la tarjeta de sonido de la cuál Direwolf obtendrá audio y a través de la cual enviará los paquetes.
 ```
 $ ADEVICE : entrada salida
 ```
 
 Por último, para la extracción del audio del transceptor se utilizar Darkice y Icecast2 (ver TFG de Antonio Serrano o http://softwarelivre.org/estudio-livre/blog/darkice-instalacion-y-configuracion)
 
-Una vez instalado, en el archivo /utils/audioconfiguration.cfg se indicará la tarjeta de audio de la cuál Darkice obtendrá el audio, similar a como se hace con Direwolf.
+Una vez instalado, en el archivo /utils/audioconfiguration.cfg se indicará la tarjeta de sonido de la cuál Darkice obtendrá el audio, similar a como se hace con Direwolf.
 
 
 Y ya está todo listo para echar a andar la aplicación!
