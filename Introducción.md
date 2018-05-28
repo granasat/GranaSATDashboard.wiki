@@ -3,12 +3,15 @@ GranaSATDashboard es una aplicación basada en web para el control de tierra de 
 Las principales funciones del dashboard son:
 * Programar pases en sus diferentes transpondedores
 * Mover rotores manualmente
-* Establecer frecuencia manualmente
+* Controlar transceptor Icom9100 manualmente
+* Escuchar audio del transceptor en remoto
 * Ver los próximos pases sobre la Ground de los satélites añadidos al sistema.
+* Visualizar satélites en directo desde el tracking
 * Añadir satélites de un amplio catálogo
 * Manejar usuarios registrados
 * Ver la información de los satélites en el sistema
 * Descargar grabaciones
+* Envío y recepción de paquetes AX25 con Direwolf
 
 Además cuenta con una vista TreeView donde se pueden modificar la mayor parte de las configuraciones de config.json, así como otras funciones tales como ver el log, mover antenas, cambiar frecuencia, etc.
 
@@ -24,11 +27,13 @@ Cuando iniciemos sesión el número de pestañas aumentará (dependiendo de el n
 
 Las diferentes pestañas son:
 * Rotors: Para mover los rotores manualmente.
-* Antennas: Para establecer la frecuencia manualmente.
+* Transceiver: Para controlar el transceptor manualmente.
 * Terminal: Un "Terminal" con una serie de herramientas para controlar el sistema.
 * Passes: Los pases de los satélites añadidos al sistema que pasan por la Ground. Se puede ver un polar graph de por donde pasa el satélite y programar el pase en el transpondedor que el usuario elija.
 * Management: Para administrar los permisos de los usuarios registrados.
 * Satellites: Desde aquí se podrá añadir, editar y ver la información de los satélites de la base de datos. Cuando añades un satélite te da la opción de importarlo de una base de datos externa con un amplio abanico de satellites.
 * Recordings: Para descargar los pases que han sido previamente grabados.
+* Tracking: Para visualizar en vivo los satélites de la base de datos 
 * Account > Configuration: TreeView donde se podrá modificar la mayor parte de los elementos de config.json y además hacer otras tareas como establecer una frecuencia, ver el logger, mover antenas, etc.
 * Account > Logout: Para salir de la sesión actual.
+* Account > My Profile: Para modificar los datos del usuario
