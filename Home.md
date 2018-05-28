@@ -54,7 +54,7 @@ $ ADEVICE : entrada salida
 
 Por último, para la extracción del audio del transceptor se utilizar Darkice y Icecast2 (ver TFG de Antonio Serrano o http://softwarelivre.org/estudio-livre/blog/darkice-instalacion-y-configuracion)
 
-Una vez instalado, en el archivo /utils/audioconfiguration.cfg se indicará la tarjeta de sonido de la cuál Darkice obtendrá el audio, similar a como se hace con Direwolf.
+Una vez instalado, en el archivo /utils/audioStreaming.cfg se indicará la tarjeta de sonido de la cuál Darkice obtendrá el audio, similar a como se hace con Direwolf.
 
 
 Y ya está todo listo para echar a andar la aplicación!
