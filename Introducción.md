@@ -28,7 +28,7 @@ Cuando iniciemos sesión el número de pestañas aumentará (dependiendo de el n
 Las diferentes pestañas son:
 * Rotors: Para mover los rotores manualmente.
 * Transceiver: Para controlar el transceptor manualmente.
-* Terminal: Un "Terminal" con una serie de herramientas para controlar el sistema.
+* Terminal: Un "Terminal" con una serie de herramientas para controlar el sistema, enviando paquetes codificados en AX25 y recibiendo y decodificándolos con Direwolf.
 * Passes: Los pases de los satélites añadidos al sistema que pasan por la Ground. Se puede ver un polar graph de por donde pasa el satélite y programar el pase en el transpondedor que el usuario elija.
 * Management: Para administrar los permisos de los usuarios registrados.
 * Satellites: Desde aquí se podrá añadir, editar y ver la información de los satélites de la base de datos. Cuando añades un satélite te da la opción de importarlo de una base de datos externa con un amplio abanico de satellites.
