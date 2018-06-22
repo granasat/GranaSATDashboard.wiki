@@ -1,4 +1,4 @@
-Un elemento esencial es los pases, y es importante ver como se gestiona. Primero hay que ver un poco de teoría de lo que es un pase. Cada satélite cuenta con una ecuación conocida como TLE que define su órbita, y así se puede conocer la posición en la que está en cada momento. Un ejemplo de un TLE sería este, el de un NOAA 19:
+Un elemento esencial es los pases, y es importante ver como se gestiona. Primero hay que ver un poco de teoría de lo que es un pase. Cada satélite cuenta con una ecuación conocida como TLE que define su órbita, con el cuál se puede conocer la posición de este en cada momento haciendo uso del algoritmo de predicción orbital SGP4. Un ejemplo de un TLE sería este, el de un NOAA 19:
 ```
 NOAA 19                 
 1 33591U 09005A   17271.49831915  .00000157  00000-0  11068-3 0  9995
